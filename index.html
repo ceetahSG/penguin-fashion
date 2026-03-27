@@ -4,61 +4,257 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Penguin Fasion | Home</title>
+    <title>Penguin Fashion | Home</title>
 
-    <!-- Google font cdn -->
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link
         href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Roboto:ital,wght@0,100..900;1,100..900&display=swap"
         rel="stylesheet">
-    <!-- custom css link -->
     <link rel="stylesheet" href="style.css">
-    <!-- tailwind css cdn -->
     <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
-
-
 </head>
 
-<body>
-    <header class=" bg-[#FFFBF0] relative ]">
-        <nav class="flex justify-between py-4 container mx-auto">
-            <div><img src="./assets/icons/logo.png" alt="" class="h-[31px] w-[225px]"></div>
-            <ul class="items-center font-semibold gap-10 hidden md:flex">
-                <li>Home</li>
-                <li>Product</li>
-                <li>About Us</li>
-                <li>Contact Us</li>
+<body class="overflow-x-hidden font-roboto text-[#3E3E3E] bg-[#FAFAFA]">
+
+    <header class="bg-[#FFFBF0] relative pb-10">
+
+        <nav class="flex justify-between items-center py-6 px-4 xl:px-0 container mx-auto">
+            <div class="cursor-pointer transition-transform duration-300 hover:scale-105">
+                <img src="./assets/icons/logo.png" alt="Logo" class="h-[25px] md:h-[31px] w-auto">
+            </div>
+
+            <ul class="items-center font-semibold gap-10 hidden md:flex cursor-pointer">
+                <li class="hover:text-[#FABE4C] transition-all duration-300 ease-in-out transform hover:-translate-y-1">
+                    Home</li>
+                <li class="hover:text-[#FABE4C] transition-all duration-300 ease-in-out transform hover:-translate-y-1">
+                    Product</li>
+                <li class="hover:text-[#FABE4C] transition-all duration-300 ease-in-out transform hover:-translate-y-1">
+                    About Us</li>
+                <li class="hover:text-[#FABE4C] transition-all duration-300 ease-in-out transform hover:-translate-y-1">
+                    Contact Us</li>
             </ul>
-            <span class="md:hidden"><img src="assets/icons/bars-solid.png" alt="" class="h-[30px] w-[30px]"></span>
 
-
-
+            <span class="md:hidden cursor-pointer transition-transform duration-300 hover:scale-110 active:scale-95">
+                <img src="assets/icons/bars-solid.png" alt="Menu" class="h-[25px] w-[25px]">
+            </span>
         </nav>
-        <section class="flex justify-between items-center py-4 container mx-auto min-h[75vh] ">
-            <div>
-                <h2 class="text-[#FABE4C] text-[80px] leading-15 md:leading-10">Be the Penguins </h2>
-                <h1 class="text-[#363958] text-[80px]">of Winter</h1>
+
+        <section
+            class="flex flex-col md:flex-row items-center justify-between py-10 md:py-16 px-4 xl:px-0 container mx-auto min-h-[75vh] gap-8">
+
+            <div class="text-left w-full md:w-1/2 flex flex-col justify-center items-start z-10">
+                <h2
+                    class="text-[#FABE4C] text-5xl sm:text-6xl md:text-7xl lg:text-[80px] leading-tight font-bebas uppercase">
+                    Be the Penguins
                 </h2>
-                <p class="text-[#3E3E3E] text-[16px]">Lorem Ipsum is simply dummy text of the printing and typesetting
-                    industry.</p>
+
+                <h1
+                    class="text-[#363958] text-5xl sm:text-6xl md:text-7xl lg:text-[80px] font-bebas uppercase leading-tight">
+                    of Winter
+                </h1>
+
+                <p class="text-[#3E3E3E] text-base sm:text-lg mt-4 max-w-md">
+                    Lorem Ipsum is simply dummy text of the printing and typesetting industry.
+                </p>
+
                 <button
-                    class="bg-[#85A019] rounded-[10px] h-[60px] w-[170px] my-2 text-white font-semibold inline-flex items-center justify-center gap-2">
-
-                    <!-- Cart Icon -->
-                    <img src="assets/icons/shopping-cart 1.png" alt="" class="h-6 w-6">
-
+                    class="bg-[#85A019] hover:bg-[#728915] rounded-[10px] h-[55px] w-40 mt-6 text-white font-semibold inline-flex items-center justify-center gap-2 transition-all duration-300 ease-in-out transform hover:-translate-y-1 hover:shadow-lg active:scale-95 group">
+                    <img src="assets/icons/shopping-cart 1.png" alt="Cart"
+                        class="h-5 w-5 transition-transform duration-300 group-hover:-rotate-12">
                     BUY NOW
                 </button>
-
             </div>
-            <img src="assets/images/model.png" alt="">
+
+            <div
+                class="w-full md:w-1/2 flex justify-center md:justify-end z-10 transition-transform duration-700 ease-in-out hover:scale-105">
+                <img src="assets/images/model.png" alt="Model" class="w-[280px] sm:w-[350px] lg:w-full max-w-[450px]">
+            </div>
 
         </section>
-        <img src="assets/icons/banner_dot.png" alt="" class="absolute md:-top-25 left-[500px]">
 
+        <img src="assets/icons/banner_dot.png" alt=""
+            class="hidden lg:block absolute -top-18 right-20 w-24 lg:w-32 z-0 opacity-80 animate-pulse">
 
     </header>
+
+    <section class="container mx-auto my-20 px-4 xl:px-0">
+        <h2 class="text-4xl md:text-[48px] text-[#363958] font-bold mb-10 text-center md:text-left">WOMAN JACKET</h2>
+
+        <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
+            <div
+                class="bg-white shadow-xl hover:shadow-2xl p-5 w-full max-w-sm mx-auto rounded-[20px] flex flex-col gap-4 group transition-all duration-300 ease-in-out transform hover:-translate-y-3 cursor-pointer">
+                <div class="bg-gray-100 rounded-[25px] flex justify-center p-4 overflow-hidden">
+                    <img src="assets/images/jacket-1.png" alt="Yellow Coat Jacket"
+                        class="w-full max-w-[293px] object-contain transition-transform duration-500 ease-in-out group-hover:scale-110">
+                </div>
+                <h4 class="font-bold text-2xl text-[#363958] group-hover:text-[#FABE4C] transition-colors duration-300">
+                    Yellow Coat Jacket</h4>
+                <p class="font-normal text-base text-gray-500">Lorem ipsum dolor sit, amet consectetur adipisicing elit.
+                    Maiores, quaerat!</p>
+
+                <div class="flex items-center justify-between mt-auto pt-2">
+                    <h4 class="font-black text-4xl text-[#FABE4C]">$234</h4>
+                    <button
+                        class="bg-[#85A019] hover:bg-[#728915] rounded-[10px] h-[55px] w-36 text-white font-semibold inline-flex items-center justify-center gap-2 transition-all duration-300 ease-in-out transform hover:shadow-md active:scale-95">
+                        <img src="assets/icons/shopping-cart 1.png" alt="Cart" class="h-5 w-5">
+                        BUY NOW
+                    </button>
+                </div>
+            </div>
+
+            <div
+                class="bg-white shadow-xl hover:shadow-2xl p-5 w-full max-w-sm mx-auto rounded-[20px] flex flex-col gap-4 group transition-all duration-300 ease-in-out transform hover:-translate-y-3 cursor-pointer">
+                <div class="bg-gray-100 rounded-[25px] flex justify-center p-4 overflow-hidden">
+                    <img src="assets/images/jacket-2.png" alt="Ladies Jacket"
+                        class="w-full max-w-[293px] object-contain transition-transform duration-500 ease-in-out group-hover:scale-110">
+                </div>
+                <h4 class="font-bold text-2xl text-[#363958] group-hover:text-[#FABE4C] transition-colors duration-300">
+                    Ladies Jacket</h4>
+                <p class="font-normal text-base text-gray-500">Lorem ipsum dolor sit, amet consectetur adipisicing elit.
+                    Maiores, quaerat!</p>
+
+                <div class="flex items-center justify-between mt-auto pt-2">
+                    <h4 class="font-black text-4xl text-[#FABE4C]">$234</h4>
+                    <button
+                        class="bg-[#85A019] hover:bg-[#728915] rounded-[10px] h-[55px] w-36 text-white font-semibold inline-flex items-center justify-center gap-2 transition-all duration-300 ease-in-out transform hover:shadow-md active:scale-95">
+                        <img src="assets/icons/shopping-cart 1.png" alt="Cart" class="h-5 w-5">
+                        BUY NOW
+                    </button>
+                </div>
+            </div>
+
+            <div
+                class="bg-white shadow-xl hover:shadow-2xl p-5 w-full max-w-sm mx-auto rounded-[20px] flex flex-col gap-4 group transition-all duration-300 ease-in-out transform hover:-translate-y-3 cursor-pointer">
+                <div class="bg-gray-100 rounded-[25px] flex justify-center p-4 overflow-hidden">
+                    <img src="assets/images/jacket-3.png" alt="Woman Leather Jacket"
+                        class="w-full max-w-[293px] object-contain transition-transform duration-500 ease-in-out group-hover:scale-110">
+                </div>
+                <h4 class="font-bold text-2xl text-[#363958] group-hover:text-[#FABE4C] transition-colors duration-300">
+                    Woman Leather Jacket</h4>
+                <p class="font-normal text-base text-gray-500">Lorem ipsum dolor sit, amet consectetur adipisicing elit.
+                    Maiores, quaerat!</p>
+
+                <div class="flex items-center justify-between mt-auto pt-2">
+                    <h4 class="font-black text-4xl text-[#FABE4C]">$234</h4>
+                    <button
+                        class="bg-[#85A019] hover:bg-[#728915] rounded-[10px] h-[55px] w-36 text-white font-semibold inline-flex items-center justify-center gap-2 transition-all duration-300 ease-in-out transform hover:shadow-md active:scale-95">
+                        <img src="assets/icons/shopping-cart 1.png" alt="Cart" class="h-5 w-5">
+                        BUY NOW
+                    </button>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="container mx-auto my-20 px-4 xl:px-0">
+        <h2 class="text-4xl md:text-[48px] text-[#363958] font-bold mb-10 text-center md:text-left">MAN JACKET</h2>
+
+        <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
+            <div
+                class="bg-white shadow-xl hover:shadow-2xl p-5 w-full max-w-sm mx-auto rounded-[20px] flex flex-col gap-4 group transition-all duration-300 ease-in-out transform hover:-translate-y-3 cursor-pointer">
+                <div class="bg-gray-100 rounded-[25px] flex justify-center p-4 overflow-hidden">
+                    <img src="assets/images/jacket-4.png" alt="Showboard Jacket Mens"
+                        class="w-full max-w-[293px] object-contain transition-transform duration-500 ease-in-out group-hover:scale-110">
+                </div>
+                <h4 class="font-bold text-2xl text-[#363958] group-hover:text-[#FABE4C] transition-colors duration-300">
+                    Showboard Jacket Mens</h4>
+                <p class="font-normal text-base text-gray-500">Lorem ipsum dolor sit, amet consectetur adipisicing elit.
+                    Maiores, quaerat!</p>
+
+                <div class="flex items-center justify-between mt-auto pt-2">
+                    <h4 class="font-black text-4xl text-[#FABE4C]">$234</h4>
+                    <button
+                        class="bg-[#85A019] hover:bg-[#728915] rounded-[10px] h-[55px] w-36 text-white font-semibold inline-flex items-center justify-center gap-2 transition-all duration-300 ease-in-out transform hover:shadow-md active:scale-95">
+                        <img src="assets/icons/shopping-cart 1.png" alt="Cart" class="h-5 w-5">
+                        BUY NOW
+                    </button>
+                </div>
+            </div>
+
+            <div
+                class="bg-white shadow-xl hover:shadow-2xl p-5 w-full max-w-sm mx-auto rounded-[20px] flex flex-col gap-4 group transition-all duration-300 ease-in-out transform hover:-translate-y-3 cursor-pointer">
+                <div class="bg-gray-100 rounded-[25px] flex justify-center p-4 overflow-hidden">
+                    <img src="assets/images/jacket-5.png" alt="Man Leather Jackets"
+                        class="w-full max-w-[293px] object-contain transition-transform duration-500 ease-in-out group-hover:scale-110">
+                </div>
+                <h4 class="font-bold text-2xl text-[#363958] group-hover:text-[#FABE4C] transition-colors duration-300">
+                    Man Leather Jackets</h4>
+                <p class="font-normal text-base text-gray-500">Lorem ipsum dolor sit, amet consectetur adipisicing elit.
+                    Maiores, quaerat!</p>
+
+                <div class="flex items-center justify-between mt-auto pt-2">
+                    <h4 class="font-black text-4xl text-[#FABE4C]">$234</h4>
+                    <button
+                        class="bg-[#85A019] hover:bg-[#728915] rounded-[10px] h-[55px] w-36 text-white font-semibold inline-flex items-center justify-center gap-2 transition-all duration-300 ease-in-out transform hover:shadow-md active:scale-95">
+                        <img src="assets/icons/shopping-cart 1.png" alt="Cart" class="h-5 w-5">
+                        BUY NOW
+                    </button>
+                </div>
+            </div>
+
+            <div
+                class="bg-white shadow-xl hover:shadow-2xl p-5 w-full max-w-sm mx-auto rounded-[20px] flex flex-col gap-4 group transition-all duration-300 ease-in-out transform hover:-translate-y-3 cursor-pointer">
+                <div class="bg-gray-100 rounded-[25px] flex justify-center p-4 overflow-hidden">
+                    <img src="assets/images/jacket-6.png" alt="Man Casual Jacket"
+                        class="w-full max-w-[293px] object-contain transition-transform duration-500 ease-in-out group-hover:scale-110">
+                </div>
+                <h4 class="font-bold text-2xl text-[#363958] group-hover:text-[#FABE4C] transition-colors duration-300">
+                    Man Casual Jacket</h4>
+                <p class="font-normal text-base text-gray-500">Lorem ipsum dolor sit, amet consectetur adipisicing elit.
+                    Maiores, quaerat!</p>
+
+                <div class="flex items-center justify-between mt-auto pt-2">
+                    <h4 class="font-black text-4xl text-[#FABE4C]">$234</h4>
+                    <button
+                        class="bg-[#85A019] hover:bg-[#728915] rounded-[10px] h-[55px] w-36 text-white font-semibold inline-flex items-center justify-center gap-2 transition-all duration-300 ease-in-out transform hover:shadow-md active:scale-95">
+                        <img src="assets/icons/shopping-cart 1.png" alt="Cart" class="h-5 w-5">
+                        BUY NOW
+                    </button>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <footer
+        class="container mx-auto my-20 lg:my-32 px-4 xl:px-0 flex flex-col-reverse lg:flex-row justify-between items-center gap-12">
+        <div class="flex flex-col gap-6 w-full lg:w-1/2">
+
+            <div
+                class="flex flex-col sm:flex-row justify-start items-center w-full shadow-md hover:shadow-xl rounded-[20px] gap-6 p-6 bg-white transition-all duration-300 ease-in-out transform hover:-translate-y-2 cursor-default">
+                <img src="assets/icons/house.png" alt="House" class="h-[82px] w-[78px] object-contain">
+                <div class="flex flex-col gap-2 text-center sm:text-left">
+                    <h4 class="font-bold text-2xl text-[#363958]">Find The Perfect Fit</h4>
+                    <p class="text-base text-[#3E3E3E]">Everybody is different, which is why we offer styles for every
+                        body.</p>
+                </div>
+            </div>
+
+            <div
+                class="flex flex-col sm:flex-row justify-start items-center w-full shadow-md hover:shadow-xl rounded-[20px] gap-6 p-6 bg-white transition-all duration-300 ease-in-out transform hover:-translate-y-2 cursor-default">
+                <img src="assets/icons/box.png" alt="Box" class="h-[79px] w-[76px] object-contain">
+                <div class="flex flex-col gap-2 text-center sm:text-left">
+                    <h4 class="font-bold text-2xl text-[#363958]">Free Exchange</h4>
+                    <p class="text-base text-[#3E3E3E]">One of the many reasons you can shop with peace of mind.</p>
+                </div>
+            </div>
+
+            <div
+                class="flex flex-col sm:flex-row justify-start items-center w-full shadow-md hover:shadow-xl rounded-[20px] gap-6 p-6 bg-white transition-all duration-300 ease-in-out transform hover:-translate-y-2 cursor-default">
+                <img src="assets/icons/question.png" alt="Question" class="h-[71px] w-[76px] object-contain">
+                <div class="flex flex-col gap-2 text-center sm:text-left">
+                    <h4 class="font-bold text-2xl text-[#363958]">Contact Our Seller</h4>
+                    <p class="text-base text-[#3E3E3E]">They are here to help you. That's quite literally what we pay
+                        them for.</p>
+                </div>
+            </div>
+
+        </div>
+
+        <div class="w-full lg:w-1/2 flex justify-center transition-transform duration-700 hover:scale-105">
+            <img src="assets/images/shopping.png" alt="Shopping" class="w-full max-w-[599px] object-contain">
+        </div>
+    </footer>
 
 </body>
 
